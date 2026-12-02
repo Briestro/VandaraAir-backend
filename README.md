@@ -147,6 +147,14 @@ Protected routes require the header `Authorization: Bearer <token>`.
 
 The API runs on **Render** with a **MongoDB Atlas** database. The frontend is hosted separately on Vercel.
 
+## My Contributions
+
+I built the **Airports** and **Flights** modules of this API:
+
+- **Airports:** create, update, delete (admin only), list all, and get by ID, with a check that blocks duplicate IATA codes
+- **Flights:** create, update, delete (admin only), list all, and get by ID, with validation that the origin and destination differ, that both airports exist, and that flight numbers are unique
+- **Flight search:** filter by origin and destination (airport code or city, case-insensitive) and maximum price, with results sorted by price and airport details included
+
 ## Team
 
 Built as a four-person bootcamp group project.
