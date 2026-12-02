@@ -1,2 +1,4 @@
 node_modules
 printf "\n.env\n".env
+
+.env

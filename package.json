@@ -4,8 +4,9 @@
   "description": "- **Project Name**: Vandara Air\r - **Version**: 1.0\r - **Date**: May 02, 2026\r - **Author(s)**: \r   - Catindig, Jesiah A.\r   - Lumbera, Daimler Chrysler N.\r   - Roque, Bryan Kelly V.\r   - Rosell, Nathaniel B.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "start": "node index.js",
+  "test": "echo \"Error: no test specified\" && exit 1"
+},
   "repository": {
     "type": "git",
     "url": "git@ec2-54-147-90-61.compute-1.amazonaws.com:B610/mcp-side-project-group2.git"
